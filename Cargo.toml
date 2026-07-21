@@ -1,0 +1,12 @@
+[package]
+name = "mcp-stdio"
+version = "2026.7.21"
+edition = "2021"
+description = "A tiny, synchronous, tokio-free MCP server over stdio. For read-only tools that don't need the full SDK."
+license = "MIT"
+repository = "https://github.com/ducks/mcp-stdio"
+keywords = ["mcp", "stdio", "jsonrpc", "llm", "agent"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+serde_json = "1"
